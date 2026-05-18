@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — Naomi Solange Nzaha</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/icone.jpeg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ─── LOGO ─── -->
+  <a href="index.html" class="logo-metallique">
+    <img src="assets/images/icone.jpg" alt="Logo" class="logo-img">
+  </a>
+  <header class="cv-header">
+    <a href="index.html" class="back-btn" data-fr="← RETOUR" data-en="← BACK">← RETOUR</a>
+    <div class="cv-member-name">Naomi Solange Nzaha</div>
+    <div class="header-actions">
+      <button class="lang-btn cv-lang-btn active" data-lang="fr">FR</button>
+      <button class="lang-btn cv-lang-btn" data-lang="en">EN</button>
+      <button class="lang-btn btn-theme" title="Toggle Theme">🌓</button>
+    </div>
+  </header>
+  <main class="cv-main">
+    <section class="video-section">
+      <video id="mainVideo" class="cv-video" src="assets/videos/naomi.mp4" controls style="display: block;"></video>
+      <nav class="video-nav">
+        <button class="nav-chip" data-time="0" data-fr="Introduction" data-en="Introduction">Introduction</button>
+        <button class="nav-chip" data-time="10" data-fr="Parcours Académique" data-en="Academic Background">Parcours Académique</button>
+        <button class="nav-chip" data-time="20" data-fr="Parcours Professionnel" data-en="Professional Background">Parcours Professionnel</button>
+        <button class="nav-chip" data-time="30" data-fr="Centre d'intérêt" data-en="Interests">Centre d'intérêt</button>
+      </nav>
+      <div class="audio-section" style="margin-top: 1.5rem; text-align: center;">
+        <p data-fr="Présentation Audio" data-en="Audio Presentation" style="margin-bottom: 0.5rem; font-weight: 500;">Présentation Audio</p>
+        <audio controls src="assets/audios/naomi.mp3" style="width: 100%; max-width: 400px; border-radius: 8px;"></audio>
+      </div>
+    </section>
+
+    <div class="cv-grid">
+      <aside class="cv-sidebar">
+        <div class="profile-card">
+          <img src="assets/images/naomi.jpg" class="profile-img" alt="Naomi">
+          <h3>Contact</h3>
+          <div class="contact-info">
+            <div>📍 Yaoundé, Cameroun</div>
+            <div>📧 naomi.nzaha@email.com</div>
+            <div>🎓 ICT4D - Univ. Yaoundé I</div>
+          </div>
+          <h3>Compétences</h3>
+          <div class="tag-group">
+            <span class="tag">Python (Django)</span>
+            <span class="tag">Java</span>
+            <span class="tag">PHP</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">UML</span>
+            <span class="tag">Architecture logicielle</span>
+          </div>
+        </div>
+      </aside>
+      <section>
+        <div class="cv-section">
+          <h2 data-fr="Profil Professionnel" data-en="Professional Profile">Profil Professionnel</h2>
+          <p data-fr="Naomi maîtrise le développement Web (Django, PHP) et l'analyse UML. Elle conçoit des architectures logicielles rigoureuses et innovantes, avec une expertise en bases de données relationnelles."
+            data-en="Naomi masters web development (Django, PHP) and UML analysis. She designs rigorous and innovative software architectures, with expertise in relational databases.">
+            Naomi maîtrise le développement Web (Django, PHP) et l'analyse UML. Elle conçoit des architectures
+            logicielles rigoureuses et innovantes, avec une expertise en bases de données relationnelles.</p>
+        </div>
+        <div class="cv-section">
+          <h2 data-fr="Formation" data-en="Education">Formation</h2>
+          <div class="cv-item">
+            <span class="cv-date">2024 - 2026</span>
+            <h4 data-fr="ICT4D" data-en="ICT4D">ICT4D</h4>
+            <p>Université de Yaoundé I</p>
+          </div>
+        </div>
+        <div class="cv-section">
+          <h2 data-fr="Projets" data-en="Projects">Projets</h2>
+          <ul>
+            <li>Applications web Django</li>
+            <li>Modélisation UML de systèmes complexes</li>
+            <li>Bases de données PostgreSQL</li>
+          </ul>
+        </div>
+        <div class="cv-section">
+          <h2 data-fr="Langues" data-en="Languages">Langues</h2>
+          <p><strong>Français :</strong> Natif</p>
+          <p><strong>Anglais :</strong> Courant</p>
+        </div>
+        <div class="cv-section">
+          <h2 data-fr="Centres d'intérêt" data-en="Interests">Centres d'intérêt</h2>
+          <p>Développement logiciel, Architecture de systèmes, Innovation technologique.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">© 2026 Groupe 7 — ICT4D, Université de Yaoundé I</footer>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

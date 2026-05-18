@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — Junior Tchouala Nambou</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/icone.jpeg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ─── LOGO ─── -->
+  <a href="index.html" class="logo-metallique">
+    <img src="assets/images/icone.jpg" alt="Logo" class="logo-img">
+  </a>
+
+  <!-- ─── HEADER ─── -->
+  <header class="cv-header">
+    <a href="index.html" class="back-btn" data-fr="← RETOUR" data-en="← BACK">← RETOUR</a>
+    <div class="cv-member-name">Junior Tchouala Nambou</div>
+    <div class="header-actions">
+      <button class="lang-btn cv-lang-btn active" data-lang="fr">FR</button>
+      <button class="lang-btn cv-lang-btn" data-lang="en">EN</button>
+      <button class="lang-btn btn-theme" title="Toggle Theme">🌓</button>
+    </div>
+  </header>
+
+  <!-- ─── MAIN ─── -->
+  <main class="cv-main">
+
+    <section class="video-section">
+      <video id="mainVideo" class="cv-video" src="assets/videos/junior.mp4" controls style="display: block;"></video>
+      <nav class="video-nav">
+        <button class="nav-chip" data-time="0" data-fr="Introduction" data-en="Introduction">Introduction</button>
+        <button class="nav-chip" data-time="10" data-fr="Parcours Académique" data-en="Academic Background">Parcours Académique</button>
+        <button class="nav-chip" data-time="20" data-fr="Parcours Professionnel" data-en="Professional Background">Parcours Professionnel</button>
+        <button class="nav-chip" data-time="30" data-fr="Centre d'intérêt" data-en="Interests">Centre d'intérêt</button>
+      </nav>
+      <div class="audio-section" style="margin-top: 1.5rem; text-align: center;">
+        <p data-fr="Présentation Audio" data-en="Audio Presentation" style="margin-bottom: 0.5rem; font-weight: 500;">Présentation Audio</p>
+        <audio controls src="assets/audios/junior.mp3" style="width: 100%; max-width: 400px; border-radius: 8px;"></audio>
+      </div>
+    </section>
+
+
+    <!-- CV GRID -->
+    <div class="cv-grid">
+
+      <!-- SIDEBAR -->
+      <aside class="cv-sidebar">
+        <div class="profile-card">
+          <img src="assets/images/Junior.jpg" class="profile-img" alt="Junior Tchouala Nambou">
+          <h3 data-fr="Contact" data-en="Contact">Contact</h3>
+          <div class="contact-info">
+            <div>📍 Yaoundé, Cameroun</div>
+            <div>📞 655 40 38 37</div>
+            <div>📧 juniorinfernal301@gmail.com</div>
+            <div>🎓 L2 Réseaux & Télécoms (ICT4D)</div>
+          </div>
+          <h3 data-fr="Compétences" data-en="Skills">Compétences</h3>
+          <div class="tag-group">
+            <span class="tag">Django / Node.js</span>
+            <span class="tag">Flutter / Mobile</span>
+            <span class="tag">Cisco (CCNA Prep)</span>
+            <span class="tag">Cloud Architecture</span>
+            <span class="tag">Pandas / Data</span>
+            <span class="tag">Agentic AI</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- CONTENT -->
+      <section>
+        <div class="cv-section">
+          <h2 data-fr="Profil Professionnel" data-en="Professional Profile">Profil Professionnel</h2>
+          <p data-fr="Étudiant en ICT4D passionné par les infrastructures réseau et l'architecture cloud. Combinant des compétences techniques solides en développement logiciel (Backend & Mobile) avec un esprit d'entreprise, je maîtrise la création de solutions numériques de bout en bout, de la conception système à la gestion client."
+            data-en="ICT4D student passionate about network infrastructure and cloud architecture. Combining strong technical skills in software development (Backend & Mobile) with an entrepreneurial spirit, I master end-to-end digital solution creation, from system design to client management.">
+            Étudiant en ICT4D passionné par les infrastructures réseau et l'architecture cloud. Combinant des
+            compétences techniques solides en développement logiciel (Backend & Mobile) avec un esprit d'entreprise, je
+            maîtrise la création de solutions numériques de bout en bout, de la conception système à la gestion client.
+          </p>
+        </div>
+
+        <div class="cv-section">
+          <h2 data-fr="Expériences & Entrepreneuriat" data-en="Experience & Entrepreneurship">Expériences &
+            Entrepreneuriat</h2>
+          <div class="cv-item">
+            <span class="cv-date" data-fr="En cours" data-en="Ongoing">En cours</span>
+            <h4>Fondateur — NB EasyPay</h4>
+            <p data-fr="Gestion d'une plateforme de services numériques et d'abonnements streaming."
+              data-en="Managing a digital services and streaming subscriptions platform.">Gestion d'une plateforme de
+              services numériques et d'abonnements streaming.</p>
+            <ul>
+              <li data-fr="Conception marketing et supervision de la facturation."
+                data-en="Marketing design and billing supervision.">Conception marketing et supervision de la
+                facturation.</li>
+              <li data-fr="Gestion de la relation client et des transactions."
+                data-en="Customer relationship and transaction management.">Gestion de la relation client et des
+                transactions.</li>
+            </ul>
+          </div>
+          <div class="cv-item">
+            <span class="cv-date" data-fr="Projet" data-en="Project">Projet</span>
+            <h4>Développeur Backend — ICT_Manager_v2</h4>
+            <p data-fr="Application de gestion sous Django." data-en="Management application built with Django.">
+              Application de gestion sous Django.</p>
+            <ul>
+              <li data-fr="Architecture backend et intégration SQL."
+                data-en="Backend architecture and SQL integration.">Architecture backend et intégration SQL.</li>
+              <li data-fr="Mise en place de modules de planification." data-en="Implementation of scheduling modules.">
+                Mise en place de modules de planification.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="cv-section">
+          <h2 data-fr="Formation" data-en="Education">Formation</h2>
+          <div class="cv-item">
+            <span class="cv-date" data-fr="En cours" data-en="Ongoing">En cours</span>
+            <h4 data-fr="Licence 2 en Réseaux et Télécommunications" data-en="BSc 2 in Networks and Telecommunications">
+              Licence 2 en Réseaux et Télécommunications</h4>
+            <p>Université de Yaoundé I (ICT4D)</p>
+          </div>
+          <div class="cv-item">
+            <span class="cv-date" data-fr="Diplôme" data-en="Degree">Diplôme</span>
+            <h4>GCE Advanced Level</h4>
+            <p data-fr="Parcours bilingue (Anglophone)" data-en="Bilingual track (Anglophone)">Parcours bilingue
+              (Anglophone)</p>
+          </div>
+        </div>
+
+        <div class="cv-section">
+          <h2 data-fr="Langues" data-en="Languages">Langues</h2>
+          <p><strong data-fr="Français :" data-en="French:">Français :</strong> <span data-fr="Courant"
+              data-en="Fluent">Courant</span></p>
+          <p><strong data-fr="Anglais :" data-en="English:">Anglais :</strong> <span
+              data-fr="Courant (Bilingue - GCE A-Level)" data-en="Fluent (Bilingual - GCE A-Level)">Courant (Bilingue -
+              GCE A-Level)</span></p>
+        </div>
+
+        <div class="cv-section">
+          <h2 data-fr="Centres d'intérêt" data-en="Interests">Centres d'intérêt</h2>
+          <p data-fr="Veille technologique (Domotique, Mobile, Cloud), Sports (Football, Tennis), Tutorat pédagogique."
+            data-en="Technology watch (Domotics, Mobile, Cloud), Sports (Football, Tennis), Academic tutoring.">Veille
+            technologique (Domotique, Mobile, Cloud), Sports (Football, Tennis), Tutorat pédagogique.</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer" data-fr="© 2026 Groupe 7 — ICT4D, Université de Yaoundé I"
+    data-en="© 2026 Group 7 — ICT4D, University of Yaoundé I">© 2026 Groupe 7 — ICT4D, Université de Yaoundé I</footer>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

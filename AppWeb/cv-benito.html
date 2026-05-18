@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — Benito Bryan Tenkam</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/icone.jpeg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ─── LOGO ─── -->
+  <a href="index.html" class="logo-metallique">
+    <img src="assets/images/icone.jpg" alt="Logo" class="logo-img">
+  </a>
+
+<header class="cv-header">
+  <a href="index.html" class="back-btn" data-fr="← RETOUR" data-en="← BACK">← RETOUR</a>
+  <div class="cv-member-name">Benito Bryan Tenkam</div>
+  <div class="header-actions">
+    <button class="lang-btn cv-lang-btn active" data-lang="fr">FR</button>
+    <button class="lang-btn cv-lang-btn" data-lang="en">EN</button>
+    <button class="lang-btn btn-theme" title="Toggle Theme">🌓</button>
+  </div>
+</header>
+
+<main class="cv-main">
+  <section class="video-section">
+    <video id="mainVideo" class="cv-video" src="assets/videos/benito.mp4" controls style="display: block;"></video>
+    <nav class="video-nav">
+      <button class="nav-chip" data-time="0" data-fr="Introduction" data-en="Introduction">Introduction</button>
+      <button class="nav-chip" data-time="10" data-fr="Parcours Académique" data-en="Academic Background">Parcours Académique</button>
+      <button class="nav-chip" data-time="20" data-fr="Parcours Professionnel" data-en="Professional Background">Parcours Professionnel</button>
+      <button class="nav-chip" data-time="30" data-fr="Centre d'intérêt" data-en="Interests">Centre d'intérêt</button>
+    </nav>
+    <div class="audio-section" style="margin-top: 1.5rem; text-align: center;">
+      <p data-fr="Présentation Audio" data-en="Audio Presentation" style="margin-bottom: 0.5rem; font-weight: 500;">Présentation Audio</p>
+      <audio controls src="assets/audios/benito.mp3" style="width: 100%; max-width: 400px; border-radius: 8px;"></audio>
+    </div>
+  </section>
+
+  <div class="cv-grid">
+    <aside class="cv-sidebar">
+      <div class="profile-card">
+        <img src="assets/images/benito.jpg" class="profile-img" alt="Benito">
+        <h3 data-fr="Contact" data-en="Contact">Contact</h3>
+        <div class="contact-info">
+          <div>📍 Ekie chambre froide, Yaoundé</div>
+          <div>📞 688 069 384</div>
+          <div>📧 tenkambenito97@gmail.com</div>
+          <div>🎂 18 ans</div>
+          <div>🌍 Camerounais</div>
+        </div>
+        <h3 data-fr="Compétences" data-en="Skills">Compétences</h3>
+        <div class="tag-group">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Python</span>
+          <span class="tag">Java</span>
+          <span class="tag">SQL</span>
+          <span class="tag">Flutter</span>
+          <span class="tag">React Native</span>
+          <span class="tag">UX/UI</span>
+          <span class="tag">Django</span>
+        </div>
+      </div>
+    </aside>
+
+    <section>
+      <div class="cv-section">
+        <h2 data-fr="Objectif Professionnel" data-en="Career Objective">Objectif Professionnel</h2>
+        <p data-fr="Actuellement étudiant en TIC avec une spécialisation en génie logiciel, je suis à la recherche d'un stage afin d'acquérir une expérience concrète dans le développement d'applications. Mes compétences en HTML, CSS, JavaScript, Java et Python, couplées à ma capacité d'analyse des besoins clients, me permettront de contribuer efficacement aux projets." data-en="Currently a TIC student specializing in software engineering, I am looking for an internship to gain concrete experience in application development. My skills in HTML, CSS, JavaScript, Java and Python, combined with my ability to analyze client needs, will allow me to contribute effectively to projects.">Actuellement étudiant en TIC avec une spécialisation en génie logiciel, je suis à la recherche d'un stage afin d'acquérir une expérience concrète dans le développement d'applications. Mes compétences en HTML, CSS, JavaScript, Java et Python, couplées à ma capacité d'analyse des besoins clients, me permettront de contribuer efficacement aux projets.</p>
+      </div>
+
+      <div class="cv-section">
+        <h2 data-fr="Parcours Scolaire" data-en="Academic Background">Parcours Scolaire</h2>
+        <div class="cv-item">
+          <span class="cv-date">2021</span>
+          <h4>BEPC</h4>
+        </div>
+        <div class="cv-item">
+          <span class="cv-date">2023</span>
+          <h4>Probatoire</h4>
+        </div>
+        <div class="cv-item">
+          <span class="cv-date">2024</span>
+          <h4 data-fr="Baccalauréat" data-en="Baccalaureate">Baccalauréat</h4>
+        </div>
+        <div class="cv-item">
+          <span class="cv-date">2025</span>
+          <h4 data-fr="Licence 1 ICT" data-en="BSc 1 ICT">Licence 1 ICT</h4>
+          <p>Université de Yaoundé I</p>
+        </div>
+      </div>
+
+      <div class="cv-section">
+        <h2 data-fr="Expériences Professionnelles" data-en="Professional Experience">Expériences Professionnelles</h2>
+        <div class="cv-item">
+          <span class="cv-date" data-fr="06/2025 - Aujourd'hui" data-en="06/2025 - Present">06/2025 - Aujourd'hui</span>
+          <h4 data-fr="Développeur — Projets scolaires" data-en="Developer — School Projects">Développeur — Projets scolaires</h4>
+          <p data-fr="Développement d'applications web, conception de bases de données, analyse des besoins clients, développement de fonctionnalités et création d'un jeu Dino Run avec météo." data-en="Web application development, database design, client needs analysis, feature development and creation of a Dino Run game with weather.">Développement d'applications web, conception de bases de données, analyse des besoins clients, développement de fonctionnalités et création d'un jeu Dino Run avec météo.</p>
+        </div>
+      </div>
+
+      <div class="cv-section">
+        <h2 data-fr="Projets Réalisés" data-en="Projects">Projets Réalisés</h2>
+        <ul>
+          <li data-fr="Application web de bibliothèque" data-en="Library web application">Application web de bibliothèque</li>
+          <li data-fr="Application de gestion d'emploi du temps (Java)" data-en="Schedule management application (Java)">Application de gestion d'emploi du temps (Java)</li>
+          <li data-fr="Application de réservation de salle" data-en="Room booking application">Application de réservation de salle</li>
+          <li data-fr="Projets avec Django (Python)" data-en="Django projects (Python)">Projets avec Django (Python)</li>
+        </ul>
+      </div>
+
+      <div class="cv-section">
+        <h2 data-fr="Langues" data-en="Languages">Langues</h2>
+        <p><strong data-fr="Français :" data-en="French:">Français :</strong> <span data-fr="Notions" data-en="Basic">Notions</span></p>
+        <p><strong data-fr="Anglais :" data-en="English:">Anglais :</strong> <span data-fr="Débutant" data-en="Beginner">Débutant</span></p>
+      </div>
+
+      <div class="cv-section">
+        <h2 data-fr="Centres d'Intérêt" data-en="Interests">Centres d'Intérêt</h2>
+        <p data-fr="Passionné par le développement logiciel, les nouvelles technologies, le design d'interfaces, la programmation web et le développement mobile." data-en="Passionate about software development, new technologies, interface design, web programming and mobile development.">Passionné par le développement logiciel, les nouvelles technologies, le design d'interfaces, la programmation web et le développement mobile.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="footer" data-fr="© 2026 Groupe 7 — ICT4D, Université de Yaoundé I" data-en="© 2026 Group 7 — ICT4D, University of Yaoundé I">© 2026 Groupe 7 — ICT4D, Université de Yaoundé I</footer>
+<script src="js/app.js"></script>
+</body>
+</html>

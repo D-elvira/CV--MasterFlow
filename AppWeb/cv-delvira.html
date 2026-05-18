@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+ <meta charset="UTF-8">   <!-- Caractères speciaux-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- gérer le responsive selon l'ecran-->
+  <title>CV — Yepmo Tchando Delvira D.</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/icone.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <a href="index.html" class="logo-metallique">
+    <img src="assets/images/icone.jpg" alt="Logo" class="logo-img">
+  </a>
+
+  <header class="cv-header">
+    <a href="index.html" class="back-btn" data-fr="← RETOUR" data-en="← BACK">← RETOUR</a>
+    <div class="cv-member-name">Yepmo Tchando Delvira Darvyane</div>
+    <div class="header-actions">
+      <button class="lang-btn cv-lang-btn active" data-lang="fr">FR</button>
+      <button class="lang-btn cv-lang-btn" data-lang="en">EN</button>
+      <button class="lang-btn btn-theme" title="Toggle Theme">🌓</button>
+    </div>
+  </header>
+
+  <main class="cv-main">
+    <section class="video-section">
+      <video id="mainVideo" class="cv-video" src="assets/videos/delvira.mp4" controls style="display: block;"></video>
+      <nav class="video-nav">
+        <button class="nav-chip" data-time="0" data-fr="Introduction" data-en="Introduction">Introduction</button>
+        <button class="nav-chip" data-time="10" data-fr="Parcours Académique" data-en="Academic Background">Parcours Académique</button>
+        <button class="nav-chip" data-time="20" data-fr="Parcours Professionnel" data-en="Professional Background">Parcours Professionnel</button>
+        <button class="nav-chip" data-time="30" data-fr="Centre d'intérêt" data-en="Interests">Centre d'intérêt</button>
+      </nav>
+      <div class="audio-section" style="margin-top: 1.5rem; text-align: center;">
+        <p data-fr="Présentation Audio" data-en="Audio Presentation" style="margin-bottom: 0.5rem; font-weight: 500;">Présentation Audio</p>
+        <audio controls src="assets/audios/delvira.mp3" style="width: 100%; max-width: 400px; border-radius: 8px;"></audio>
+      </div>
+    </section>
+
+
+    <div class="cv-grid">
+      <aside class="cv-sidebar">
+        <div class="profile-card">
+          <img src="assets/images/delvira.jpg" class="profile-img" alt="Delvira">
+          <h3 data-fr="Contact" data-en="Contact">Contact</h3>
+          <div class="contact-info">
+            <div>📍 Yaoundé, Cameroun</div>
+            <div>📞 +237 651 197 514</div>
+            <div>📧 dedeshake5@gmail.com</div>
+            <div>🎓 L2 ICT4D - Univ. Yaoundé I</div>
+          </div>
+          <h3 data-fr="Compétences" data-en="Skills">Compétences</h3>
+          <div class="tag-group">
+            <span class="tag">UI/UX Design</span>
+            <span class="tag">Full-Stack Dev</span>
+            <span class="tag">Node.js / Python</span>
+            <span class="tag">Marketing Digital</span>
+            <span class="tag">Cloud (AWS)</span>
+          </div>
+        </div>
+      </aside>
+
+      <section>
+        <div class="cv-section">
+          <h2 data-fr="Profil Professionnel" data-en="Professional Profile">Profil Professionnel</h2>
+          <p data-fr="Étudiante en 2ème année ICT4D, je suis une développeuse Full-Stack et Designer UI/UX passionnée par l'innovation. Forte d'un esprit entrepreneurial (CEO de DD's Jewelry) et d'un engagement associatif marqué (AWS Cloud Club, Hult Prize), je combine rigueur technique et sens de la communication pour mener à bien des projets numériques d'envergure."
+            data-en="2nd year ICT4D student, I'm a Full-Stack developer and UI/UX designer passionate about innovation. With an entrepreneurial spirit (CEO of DD's Jewelry) and strong community engagement (AWS Cloud Club, Hult Prize), I combine technical rigor and communication skills to deliver large-scale digital projects.">
+            Étudiante en 2ème année ICT4D, je suis une développeuse Full-Stack et Designer UI/UX passionnée par
+            l'innovation. Forte d'un esprit entrepreneurial (CEO de DD's Jewelry) et d'un engagement associatif marqué
+            (AWS Cloud Club, Hult Prize), je combine rigueur technique et sens de la communication pour mener à bien des
+            projets numériques d'envergure.</p>
+        </div>
+
+        <div class="cv-section">
+          <h2 data-fr="Expériences Professionnelles" data-en="Professional Experience">Expériences Professionnelles</h2>
+          <div class="cv-item">
+            <span class="cv-date" data-fr="2026 - Présent" data-en="2026 - Present">2026 - Présent</span>
+            <h4>Core Team Member - AWS Cloud Club (UY1)</h4>
+            <p data-fr="Engagement dans l'évangélisation des technologies Cloud."
+              data-en="Commitment to Cloud technology evangelization.">Engagement dans l'évangélisation des technologies
+              Cloud.</p>
+          </div>
+          <div class="cv-item">
+            <span class="cv-date" data-fr="2025 - Présent" data-en="2025 - Present">2025 - Présent</span>
+            <h4 data-fr="Développeuse Full-Stack & UI/UX Designer" data-en="Full-Stack Developer & UI/UX Designer">
+              Développeuse Full-Stack & UI/UX Designer</h4>
+            <p data-fr="Conception de plateformes (Vente auto, bibliothèque, gestion de notes) et identités visuelles."
+              data-en="Platform design (Auto sales, library, grade management) and visual identities.">Conception de
+              plateformes (Vente auto, bibliothèque, gestion de notes) et identités visuelles.</p>
+          </div>
+          <div class="cv-item">
+            <span class="cv-date" data-fr="2024 - Présent" data-en="2024 - Present">2024 - Présent</span>
+            <h4>CEO - DD's Jewelry</h4>
+            <p data-fr="Gestion complète d'une entreprise d'auto-entrepreneuriat en ligne."
+              data-en="Full management of an online self-entrepreneurship business.">Gestion complète d'une entreprise
+              d'auto-entrepreneuriat en ligne.</p>
+          </div>
+        </div>
+
+        <div class="cv-section">
+          <h2 data-fr="Formation" data-en="Education">Formation</h2>
+          <div class="cv-item">
+            <span class="cv-date" data-fr="2024 - Présent" data-en="2024 - Present">2024 - Présent</span>
+            <h4 data-fr="Licence 2 ICT4D" data-en="BSc 2 ICT4D">Licence 2 ICT4D</h4>
+            <p>Université de Yaoundé I</p>
+          </div>
+          <div class="cv-item">
+            <span class="cv-date">2023 - 2024</span>
+            <h4 data-fr="Baccalauréat C" data-en="Baccalaureate C">Baccalauréat C</h4>
+            <p data-fr="Collège Adventiste de Yaoundé" data-en="Adventist College of Yaoundé">Collège Adventiste de
+              Yaoundé</p>
+          </div>
+        </div>
+
+        <div class="cv-section">
+          <h2 data-fr="Langues & Intérêts" data-en="Languages & Interests">Langues & Intérêts</h2>
+          <p><strong data-fr="Langues :" data-en="Languages:">Langues :</strong> <span
+              data-fr="Français et Anglais (Bilingue)" data-en="French and English (Bilingual)">Français et Anglais
+              (Bilingue)</span></p>
+          <p><strong data-fr="Loisirs :" data-en="Hobbies:">Loisirs :</strong> <span
+              data-fr="Entrepreneuriat, Photographie, Danse, Aide associative."
+              data-en="Entrepreneurship, Photography, Dance, Community service.">Entrepreneuriat, Photographie, Danse,
+              Aide associative.</span></p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer" data-fr="© 2026 Groupe 7 — ICT4D, Université de Yaoundé I"
+    data-en="© 2026 Group 7 — ICT4D, University of Yaoundé I">© 2026 Groupe 7 — ICT4D, Université de Yaoundé I</footer>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

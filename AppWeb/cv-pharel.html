@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — Pharel</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/icone.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ─── LOGO ─── -->
+  <a href="index.html" class="logo-metallique">
+    <img src="assets/images/icone.jpg" alt="Logo" class="logo-img">
+  </a>
+  <header class="cv-header">
+    <a href="index.html" class="back-btn" data-fr="← RETOUR" data-en="← BACK">← RETOUR</a>
+    <div class="cv-member-name">Pharel</div>
+    <div class="header-actions">
+      <button class="lang-btn cv-lang-btn active" data-lang="fr">FR</button>
+      <button class="lang-btn cv-lang-btn" data-lang="en">EN</button>
+      <button class="lang-btn btn-theme" title="Toggle Theme">🌓</button>
+    </div>
+  </header>
+  <main class="cv-main">
+    <section class="video-section">
+      <video id="mainVideo" class="cv-video" src="assets/videos/pharel.mp4" controls style="display: block;"></video>
+      <nav class="video-nav">
+        <button class="nav-chip" data-time="0" data-fr="Introduction" data-en="Introduction">Introduction</button>
+        <button class="nav-chip" data-time="10" data-fr="Parcours Académique" data-en="Academic Background">Parcours Académique</button>
+        <button class="nav-chip" data-time="20" data-fr="Parcours Professionnel" data-en="Professional Background">Parcours Professionnel</button>
+        <button class="nav-chip" data-time="30" data-fr="Centre d'intérêt" data-en="Interests">Centre d'intérêt</button>
+      </nav>
+      <div class="audio-section" style="margin-top: 1.5rem; text-align: center;">
+        <p data-fr="Présentation Audio" data-en="Audio Presentation" style="margin-bottom: 0.5rem; font-weight: 500;">Présentation Audio</p>
+        <audio controls src="assets/audios/pharel.mp3" style="width: 100%; max-width: 400px; border-radius: 8px;"></audio>
+      </div>
+    </section>
+    <div class="cv-grid">
+      <aside class="cv-sidebar">
+        <div class="profile-card">
+          <img src="assets/images/pharel.jpg" class="profile-img" alt="Pharel">
+          <h3>Contact</h3>
+          <div class="contact-info">
+            <div>📍 Yaoundé, Cameroun</div>
+            <div>📧 Pharelambombo237@gmail.com</div>
+            <div>🎓 ICT4D - Univ. Yaoundé I</div>
+          </div>
+          <h3>Compétences</h3>
+          <div class="tag-group">
+            <span class="tag">Gestion d'événements</span>
+            <span class="tag">Slam & écriture</span>
+            <span class="tag">Chorégraphie</span>
+            <span class="tag">Voix off</span>
+            <span class="tag">Communication</span>
+          </div>
+        </div>
+      </aside>
+      <section>
+        <div class="cv-section">
+          <h2>Profil</h2>
+          <p>Pharel se démarque par sa créativité artistique et sa polyvalence. Elle assure la coordination artistique
+            et l'organisation d'événements culturels.</p>
+        </div>
+        <div class="cv-section">
+          <h2>Expériences</h2>
+          <div class="cv-item">
+            <span class="cv-date">En cours</span>
+            <h4>Coordination artistique</h4>
+            <p>Organisation d'événements culturels et coordination de performances artistiques.</p>
+          </div>
+        </div>
+        <div class="cv-section">
+          <h2>Langues</h2>
+          <p><strong>Français :</strong> Natif</p>
+          <p><strong>Anglais :</strong> Courant</p>
+        </div>
+        <div class="cv-section">
+          <h2>Centres d'intérêt</h2>
+          <p>Art, Communication, Événementiel, Écriture créative.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">© 2026 Groupe 7 — ICT4D, Université de Yaoundé I</footer>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
